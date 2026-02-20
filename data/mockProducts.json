@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Faux Leather Jacket",
+    "price": 79.99,
+    "description": "Stylish faux leather jacket with a modern cut.",
+    "category": "men's clothing",
+    "image": "https://via.placeholder.com/300x300.png?text=Jacket",
+    "rating": { "rate": 4.5, "count": 120 }
+  },
+  {
+    "id": 2,
+    "title": "Classic Sneakers",
+    "price": 49.99,
+    "description": "Comfortable everyday sneakers for any outfit.",
+    "category": "men's shoes",
+    "image": "https://via.placeholder.com/300x300.png?text=Sneakers",
+    "rating": { "rate": 4.2, "count": 88 }
+  },
+  {
+    "id": 3,
+    "title": "Ceramic Coffee Mug",
+    "price": 12.5,
+    "description": "12oz ceramic mug, dishwasher safe.",
+    "category": "kitchen",
+    "image": "https://via.placeholder.com/300x300.png?text=Mug",
+    "rating": { "rate": 4.8, "count": 45 }
+  },
+  {
+    "id": 4,
+    "title": "Wireless Headphones",
+    "price": 99.99,
+    "description": "Noise-cancelling over-ear wireless headphones.",
+    "category": "electronics",
+    "image": "https://via.placeholder.com/300x300.png?text=Headphones",
+    "rating": { "rate": 4.6, "count": 210 }
+  }
+]
